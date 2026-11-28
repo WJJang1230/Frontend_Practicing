@@ -1,20 +1,30 @@
 <html>
     <head>
         <link href="style.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+rel ="stylesheet"/>
     </head>
     <body>
         <div id ="top">
             <img src="https://i.namu.wiki/i/YLWe4afTswN9trHgH6A3uIscFzJiQ_abY7AMfA0Wg9EKZpm4qEvWeXusou1fOw5L9MXeQzHyWfbZvcEEEjo4O_onM7s0XdxnjOqOTZvQN0Foam_qScdEV1x7YMBsldkcZ4Bv0_0V-d2uS3SIZ1w4Xg.svg"
 width = "100px"/>
-            <input type = "search" value = "검색"/>
-            <div></div>
+            <input type = "search" value = "🔍검색"/>
+            <div>
+                <i class="fa-regular fa-house"></i>
+                <i class="fa-regular fa-paper-plane"></i>
+                <i class="fa-regular fa-compass"></i>
+                <i class="fa-regular fa-heart"></i>
+            </div>
         </div>
         <div id = "profile">
             <div id = "profile_pic">
                 <img src="image/profile.jpg" class="circle_pic"/>
             </div>
             <div id = "profile_info">
-                <div>vvodean</div>
+                <div id="id">
+                    vvodean
+                <i class="fa-solid fa-gear"></i>
+                </div>
                 <button>프로필 편집</button>
             </div>
         </div>
@@ -66,7 +76,13 @@ class="circle_pic"/>
                 83<br/>
             </div>
         </div>
-        <div>아이콘 들어갈 자리</div>
+        <div id="sub_icons">
+            <div class="selected">
+            <i class="fa-solid fa-border-all"></i></div>
+            <div><i class="fa-solid fa-circle-play"></i></div>
+            <div><i class="fa-regular fa-bookmark"></i></div>
+            <div><i class="fa-solid fa-user-tag"></i></div>
+        </div>
         <div>
             <div class="thumbnail_grid">
                 <img src = "image/thumbnails/1.jpg" class="thumbnail"/>
