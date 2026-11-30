@@ -1,2 +1,2 @@
 # Frontend_Practicing
-First Frontend Practice.
+여러공부하기
