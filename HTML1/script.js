@@ -1,6 +1,41 @@
-
 document.addEventListener("DOMContentLoaded",
     function(e) {
+        let nameEditButton=document.querySelector("#nameEditButton")
+        let editName=document.querySelector("#editNameField")
+        let okButton=document.querySelector("#okButton")
+        let newName=document.querySelector("#newName")
+        let nameHere=document.querySelector("#nameHere")
+
+        nameEditButton.addEventListener("click",
+            function(e) {
+                editName.style.display="block"
+                nameEditButton.style.display="none"
+            }
+        )
+        //전환완료
+        //block : 표현, none : 가리기
+
+        okButton.addEventListener("click", 
+            function(e) {
+                nameHere.textContent=newName.value
+                editName.style.display="none"
+                nameEditButton.style.display="block"
+            }
+        )
+
+        
+        /*
+
+        let button=document.querySelector("input")
+        let p = document.querySelector("p")
+
+        button.addEventListener("click",
+            function(e) {
+                p.textContent="JS로 입력함"
+            }
+        )
+        */
+        /*
         let button=document.querySelector("input")
 
         let img=document.querySelector("img")
@@ -19,6 +54,7 @@ document.addEventListener("DOMContentLoaded",
                     img.setAttribute("src", img1)
             }
         )
+        */
         /*
         let input=document.querySelector("input")
         input.addEventListener("click",
